@@ -1,4 +1,4 @@
-# Todolist-app
+# Todo
 Esse repositório funciona em conjunto com o REA sobre frameworks (https://github.com/jpbrandes/REARepository), o ToDoList atual refatora a versão antiga presente no REA para funcionar de maneira standalone. O Todolist do Recurso Educacional Aberto é uma versão dependente do Uvicorn rodando em segundo plano. Com essa refatoração, o aplicativo já possui uma interface gráfica e funciona de maneira independente e sem internet, exatamente como um aplicativo desktop padrão.
 
 ## src
