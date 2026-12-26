@@ -36,3 +36,6 @@ Após isso, aguarde o processo de compilação, vá até a pasta dist e o execut
 - **sys**: nativo do Python, usado diretamente para obter informações sobre a execução do programa.
 - **csv**: fornece suporte a arquivos csv, para exportar e importar.
 - **filedialog**: diálogo usado para o sistema salvar algum arquivo em determinado diretório do sistema.
+
+### Estrutura do projeto
+- `src`: Contém o código fonte da aplicação.
